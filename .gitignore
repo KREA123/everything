@@ -57,3 +57,6 @@ Desktop.ini
 venv/
 __pycache__/
 *.pyc
+
+# Built the first time ai-remote or npm run dev opens Team Chat
+src/teamchat/public/worker/

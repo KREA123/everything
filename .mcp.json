@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "everything": { "command": "node", "args": ["ai-remote/mcp.mjs"] }
+  }
+}
